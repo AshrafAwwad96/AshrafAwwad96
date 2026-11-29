@@ -6,7 +6,7 @@ I build and support enterprise applications in the **banking sector**. At **Hous
 
 Alongside my job I'm sharpening my modern stack through the **Full Stack Web Developer** program at **Dalil Information Technology**: REST APIs with **ASP.NET Core**, front ends with **Angular & TypeScript**, and databases with **PostgreSQL**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashraf%20Awwad-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraf-awwad-920a4317b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashraf%20Awwad-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraf-awwad-dev/)
 
 ---
 
@@ -44,4 +44,4 @@ Alongside my job I'm sharpening my modern stack through the **Full Stack Web Dev
 
 ---
 
-📫 Open to **Full Stack / .NET / Oracle PL/SQL** roles in banking, fintech and enterprise software. Let's connect on [LinkedIn](https://www.linkedin.com/in/ashraf-awwad-920a4317b/).
+📫 Open to **Full Stack / .NET / Oracle PL/SQL** roles in banking, fintech and enterprise software. Let's connect on [LinkedIn](https://www.linkedin.com/in/ashraf-awwad-dev/).
